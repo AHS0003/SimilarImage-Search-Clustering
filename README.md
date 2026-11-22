@@ -237,5 +237,3 @@ python -m pytest -q
 python -m ruff check .
 python -m pip check
 ~~~
-
-Les formules complètes, les conventions d’implémentation et les références sont disponibles dans la [documentation technique](docs/technical-details.md).
